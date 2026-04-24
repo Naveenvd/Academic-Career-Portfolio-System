@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql --version)",
+      "Bash(npm --version)",
+      "Bash(ng version:*)",
+      "Bash(ng build:*)",
+      "Bash(netstat -ano)"
+    ]
+  }
+}

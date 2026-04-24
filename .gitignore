@@ -1,0 +1,65 @@
+# ============================================================
+#  Campus Connect – Root .gitignore
+# ============================================================
+
+# ── SECURITY: Never commit these ─────────────────────────────
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-local.properties
+backend/src/main/resources/application-*.properties
+!backend/src/main/resources/application.properties.example
+
+# ── Uploaded user files ───────────────────────────────────────
+uploads/
+
+# ══════════════════════════════════════════════════════════════
+#  BACKEND – Java / Maven / Spring Boot
+# ══════════════════════════════════════════════════════════════
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.log
+backend/**/*.log
+
+# IDE
+backend/.idea/
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ══════════════════════════════════════════════════════════════
+#  FRONTEND – Angular / Node
+# ══════════════════════════════════════════════════════════════
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.env
+frontend/*.env
+
+# Angular cache
+frontend/.angular/cache/
+
+# IDE
+frontend/.vscode/
+frontend/.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ══════════════════════════════════════════════════════════════
+#  General
+# ══════════════════════════════════════════════════════════════
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+.env
+.env.*
+!.env.example
